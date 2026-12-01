@@ -13,9 +13,11 @@ Get the newest version from the [latest release](https://github.com/TrenchCodes/
 
 **Linux (64-bit):** AppImage, .deb or .rpm from the same release.
 
+**Android:** [stackforge-android.apk](https://github.com/TrenchCodes/myproduct-releases/releases/latest/download/stackforge-android.apk). It works with StackForge on your computer: open Settings, Devices, Pair device there, then scan the code with the app. Android asks you to allow installing apps from your browser the first time. The app tells you when a newer version is out.
+
 ### Before you run it
 
-The installers aren't code-signed yet, so Windows SmartScreen may say "Windows protected your PC" and show the publisher as unknown. Choose **More info**, then **Run anyway**. To check that a file is the one published here, compare its checksum with `SHA256SUMS-Windows.txt` or `SHA256SUMS-Linux.txt` in the release:
+The installers aren't code-signed yet, so Windows SmartScreen may say "Windows protected your PC" and show the publisher as unknown. Choose **More info**, then **Run anyway**. To check that a file is the one published here, compare its checksum with `SHA256SUMS-Windows.txt`, `SHA256SUMS-Linux.txt` or `SHA256SUMS-Android.txt` in the release:
 
 ```powershell
 Get-FileHash .\stackforge-desktop-win-x64.exe -Algorithm SHA256
