@@ -9,19 +9,23 @@ Get the newest version from the [latest release](https://github.com/TrenchCodes/
 **Windows 10 or 11 (64-bit)**
 
 - [Twine-Code-Setup.exe](https://github.com/TrenchCodes/myproduct-releases/releases/latest/download/Twine-Code-Setup.exe): a small setup (under 100 KB). It downloads the full app, checks it against the published SHA-256 checksum, then installs it.
-- [twine-code-desktop-win-x64.exe](https://github.com/TrenchCodes/myproduct-releases/releases/latest/download/twine-code-desktop-win-x64.exe): the full offline installer (about 500 MB), for machines without a steady connection.
+- [Twine-Code-Windows-x64.exe](https://github.com/TrenchCodes/myproduct-releases/releases/latest/download/Twine-Code-Windows-x64.exe): the full offline installer (about 500 MB), for machines without a steady connection.
 
-**Linux (64-bit):** AppImage, .deb or .rpm from the same release.
+**Mac with Apple silicon (M1 or newer):** [Twine-Code-Mac-Apple-Silicon.dmg](https://github.com/TrenchCodes/myproduct-releases/releases/latest/download/Twine-Code-Mac-Apple-Silicon.dmg). Open it and drag Twine Code into Applications. It isn't signed by Apple yet, so the first time, open System Settings, Privacy & Security, and choose Open Anyway.
+
+**Linux (64-bit):** [Twine-Code-Linux-x86_64.AppImage](https://github.com/TrenchCodes/myproduct-releases/releases/latest/download/Twine-Code-Linux-x86_64.AppImage) runs on any distribution; [Twine-Code-Linux-amd64.deb](https://github.com/TrenchCodes/myproduct-releases/releases/latest/download/Twine-Code-Linux-amd64.deb) is for Ubuntu and Debian; [Twine-Code-Linux-x86_64.rpm](https://github.com/TrenchCodes/myproduct-releases/releases/latest/download/Twine-Code-Linux-x86_64.rpm) is for Fedora and openSUSE.
 
 **Android:** [twine-code-android.apk](https://github.com/TrenchCodes/myproduct-releases/releases/download/android/twine-code-android.apk). It works with Twine Code on your computer: click **Connect a device** at the bottom of its sidebar, then scan the code with the app. Android asks you to allow installing apps from your browser the first time. The app tells you when a newer version is out.
 
 ### Before you run it
 
-The installers aren't code-signed yet, so Windows SmartScreen may say "Windows protected your PC" and show the publisher as unknown. Choose **More info**, then **Run anyway**. To check that a file is the one published here, compare its checksum with `SHA256SUMS-Windows.txt`, `SHA256SUMS-Linux.txt` or `SHA256SUMS-Android.txt` in the release:
+The installers aren't code-signed yet, so Windows SmartScreen may say "Windows protected your PC" and show the publisher as unknown. Choose **More info**, then **Run anyway**. To check that a file is the one published here, compare its checksum with `SHA256SUMS.txt` in the release:
 
 ```powershell
-Get-FileHash .\twine-code-desktop-win-x64.exe -Algorithm SHA256
+Get-FileHash .\Twine-Code-Windows-x64.exe -Algorithm SHA256
 ```
+
+The other files in a release (`latest.yml`, `latest-mac.yml`, `latest-linux.yml`, the `.blockmap` files and the Mac `.zip`) are what installed copies of Twine Code use to update themselves. You don't need to download them.
 
 Install [Git for Windows](https://git-scm.com/download/win) too. Twine Code keeps a history of each change through Git, which is what lets you review and undo the AI's edits. Without Git it still works, but undo is limited.
 
