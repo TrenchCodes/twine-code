@@ -13,7 +13,7 @@ Get the newest version from the [latest release](https://github.com/TrenchCodes/
 
 **Linux (64-bit):** AppImage, .deb or .rpm from the same release.
 
-**Android:** [stackforge-android.apk](https://github.com/TrenchCodes/myproduct-releases/releases/latest/download/stackforge-android.apk). It works with StackForge on your computer: open Settings, Devices, Pair device there, then scan the code with the app. Android asks you to allow installing apps from your browser the first time. The app tells you when a newer version is out.
+**Android:** [stackforge-android.apk](https://github.com/TrenchCodes/myproduct-releases/releases/download/android/stackforge-android.apk). It works with StackForge on your computer: click **Connect a device** at the bottom of its sidebar, then scan the code with the app. Android asks you to allow installing apps from your browser the first time. The app tells you when a newer version is out.
 
 ### Before you run it
 
